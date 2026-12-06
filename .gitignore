@@ -1,0 +1,6 @@
+/data/
+/scenes/
+/outputs/
+/.cache/huggingface/
+__pycache__/
+/third-party/diff-gaussian-rasterization-w-depth/

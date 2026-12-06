@@ -1,0 +1,9 @@
+numpy<2
+scipy
+pyyaml
+opencv-python-headless==4.10.0.84
+pillow
+plyfile
+kornia
+iopath
+ninja
