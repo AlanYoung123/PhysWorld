@@ -11,11 +11,13 @@ Interactive world models that simulate object dynamics are crucial for robotics,
 Overview of PhysWorld. The framework first constructs a physics-consistent digital twin from videos, then uses it to generate diverse 4D demonstrations, and finally trains a GNN-based world model for real-time future state prediction.
 
 
+## 📢 News
 
+-  [Project Page](https://physworld.github.io/) is now available!
+-  [arXiv preprint](https://arxiv.org/abs/2510.21447) is now available!
+-  GNN Inference code and model checkpoints released!
 
 ## Create the Conda environment
-
-This setup was adapted from [GS-Dynamics](https://github.com/robo-alex/gs-dynamics#installation).
 
 ```bash
 #Setup conda environment.
